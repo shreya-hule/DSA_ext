@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="845" viewBox="0 0 900 845">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="26" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#111827">Adaptive Sort vs. Baseline MergeSort</text>
+<g transform="translate(310, 40)"><line x1="0" y1="6" x2="24" y2="6" stroke="#2563eb" stroke-width="3"/><text x="30" y="10" font-family="Helvetica, Arial, sans-serif" font-size="12">Adaptive Sort</text><line x1="135" y1="6" x2="159" y2="6" stroke="#dc2626" stroke-width="3" stroke-dasharray="6,3"/><text x="165" y="10" font-family="Helvetica, Arial, sans-serif" font-size="12">Baseline MergeSort</text></g>
+<g transform="translate(30, 62)">
+<rect x="0" y="0" width="410" height="240" rx="6" fill="#f9fafb" stroke="#e5e7eb"/>
+<text x="210" y="22" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold">nearly_sorted</text>
+<line x1="58" y1="40" x2="58" y2="206" stroke="#6b7280"/>
+<line x1="58" y1="206" x2="400" y2="206" stroke="#6b7280"/>
+<line x1="58" y1="206.0" x2="400" y2="206.0" stroke="#e5e7eb"/>
+<text x="52" y="210.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">0.00</text>
+<line x1="58" y1="123.0" x2="400" y2="123.0" stroke="#e5e7eb"/>
+<text x="52" y="127.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">3.32</text>
+<line x1="58" y1="40.0" x2="400" y2="40.0" stroke="#e5e7eb"/>
+<text x="52" y="44.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">6.64</text>
+<text x="58.0" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">16</text>
+<text x="126.4" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">128</text>
+<text x="194.8" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">512</text>
+<text x="263.2" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">2000</text>
+<text x="331.6" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">5000</text>
+<text x="400.0" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">10000</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,3" points="58.0,205.9 126.4,205.0 194.8,202.1 263.2,184.1 331.6,143.6 400.0,61.7"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.4" points="58.0,206.0 126.4,205.7 194.8,205.2 263.2,203.4 331.6,198.7 400.0,190.8"/>
+<text x="229" y="234" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">Input Size (n)</text>
+<text x="14" y="123" text-anchor="middle" transform="rotate(-90 14 123)" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">ms</text>
+</g>
+<g transform="translate(450, 62)">
+<rect x="0" y="0" width="410" height="240" rx="6" fill="#f9fafb" stroke="#e5e7eb"/>
+<text x="210" y="22" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold">dense_small_range</text>
+<line x1="58" y1="40" x2="58" y2="206" stroke="#6b7280"/>
+<line x1="58" y1="206" x2="400" y2="206" stroke="#6b7280"/>
+<line x1="58" y1="206.0" x2="400" y2="206.0" stroke="#e5e7eb"/>
+<text x="52" y="210.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">0.00</text>
+<line x1="58" y1="123.0" x2="400" y2="123.0" stroke="#e5e7eb"/>
+<text x="52" y="127.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">4.09</text>
+<line x1="58" y1="40.0" x2="400" y2="40.0" stroke="#e5e7eb"/>
+<text x="52" y="44.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">8.17</text>
+<text x="58.0" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">16</text>
+<text x="126.4" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">128</text>
+<text x="194.8" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">512</text>
+<text x="263.2" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">2000</text>
+<text x="331.6" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">5000</text>
+<text x="400.0" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">10000</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,3" points="58.0,205.9 126.4,205.2 194.8,201.6 263.2,183.7 331.6,137.9 400.0,61.7"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.4" points="58.0,205.9 126.4,205.7 194.8,205.3 263.2,203.7 331.6,200.7 400.0,195.4"/>
+<text x="229" y="234" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">Input Size (n)</text>
+<text x="14" y="123" text-anchor="middle" transform="rotate(-90 14 123)" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">ms</text>
+</g>
+<g transform="translate(30, 312)">
+<rect x="0" y="0" width="410" height="240" rx="6" fill="#f9fafb" stroke="#e5e7eb"/>
+<text x="210" y="22" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold">random_wide</text>
+<line x1="58" y1="40" x2="58" y2="206" stroke="#6b7280"/>
+<line x1="58" y1="206" x2="400" y2="206" stroke="#6b7280"/>
+<line x1="58" y1="206.0" x2="400" y2="206.0" stroke="#e5e7eb"/>
+<text x="52" y="210.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">0.00</text>
+<line x1="58" y1="123.0" x2="400" y2="123.0" stroke="#e5e7eb"/>
+<text x="52" y="127.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">4.34</text>
+<line x1="58" y1="40.0" x2="400" y2="40.0" stroke="#e5e7eb"/>
+<text x="52" y="44.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">8.68</text>
+<text x="58.0" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">16</text>
+<text x="126.4" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">128</text>
+<text x="194.8" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">512</text>
+<text x="263.2" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">2000</text>
+<text x="331.6" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">5000</text>
+<text x="400.0" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">10000</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,3" points="58.0,205.9 126.4,205.3 194.8,202.1 263.2,184.8 331.6,143.5 400.0,62.9"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.4" points="58.0,205.9 126.4,205.2 194.8,201.8 263.2,184.8 331.6,139.6 400.0,61.7"/>
+<text x="229" y="234" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">Input Size (n)</text>
+<text x="14" y="123" text-anchor="middle" transform="rotate(-90 14 123)" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">ms</text>
+</g>
+<g transform="translate(450, 312)">
+<rect x="0" y="0" width="410" height="240" rx="6" fill="#f9fafb" stroke="#e5e7eb"/>
+<text x="210" y="22" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold">reverse_wide</text>
+<line x1="58" y1="40" x2="58" y2="206" stroke="#6b7280"/>
+<line x1="58" y1="206" x2="400" y2="206" stroke="#6b7280"/>
+<line x1="58" y1="206.0" x2="400" y2="206.0" stroke="#e5e7eb"/>
+<text x="52" y="210.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">0.00</text>
+<line x1="58" y1="123.0" x2="400" y2="123.0" stroke="#e5e7eb"/>
+<text x="52" y="127.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">3.32</text>
+<line x1="58" y1="40.0" x2="400" y2="40.0" stroke="#e5e7eb"/>
+<text x="52" y="44.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">6.63</text>
+<text x="58.0" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">16</text>
+<text x="126.4" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">128</text>
+<text x="194.8" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">512</text>
+<text x="263.2" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">2000</text>
+<text x="331.6" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">5000</text>
+<text x="400.0" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">10000</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,3" points="58.0,205.9 126.4,205.2 194.8,202.0 263.2,185.0 331.6,142.7 400.0,68.9"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.4" points="58.0,205.9 126.4,205.1 194.8,201.9 263.2,184.1 331.6,138.8 400.0,61.7"/>
+<text x="229" y="234" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">Input Size (n)</text>
+<text x="14" y="123" text-anchor="middle" transform="rotate(-90 14 123)" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">ms</text>
+</g>
+<g transform="translate(30, 562)">
+<rect x="0" y="0" width="410" height="240" rx="6" fill="#f9fafb" stroke="#e5e7eb"/>
+<text x="210" y="22" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold">misleading_signal</text>
+<line x1="58" y1="40" x2="58" y2="206" stroke="#6b7280"/>
+<line x1="58" y1="206" x2="400" y2="206" stroke="#6b7280"/>
+<line x1="58" y1="206.0" x2="400" y2="206.0" stroke="#e5e7eb"/>
+<text x="52" y="210.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">0.00</text>
+<line x1="58" y1="123.0" x2="400" y2="123.0" stroke="#e5e7eb"/>
+<text x="52" y="127.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">5.27</text>
+<line x1="58" y1="40.0" x2="400" y2="40.0" stroke="#e5e7eb"/>
+<text x="52" y="44.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">10.55</text>
+<text x="58.0" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">16</text>
+<text x="126.4" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">128</text>
+<text x="194.8" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">512</text>
+<text x="263.2" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">2000</text>
+<text x="331.6" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">5000</text>
+<text x="400.0" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">10000</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,3" points="58.0,206.0 126.4,205.5 194.8,203.4 263.2,192.4 331.6,165.3 400.0,112.1"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.4" points="58.0,206.0 126.4,204.8 194.8,200.4 263.2,181.4 331.6,137.3 400.0,61.7"/>
+<text x="229" y="234" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">Input Size (n)</text>
+<text x="14" y="123" text-anchor="middle" transform="rotate(-90 14 123)" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#4b5563">ms</text>
+</g>
+</svg>
